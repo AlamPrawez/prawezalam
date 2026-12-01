@@ -21,6 +21,21 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+
+  async redirects() {
+    return [
+      {
+        source: "/services/next-js-development-services",
+        destination: "/services/next-js-development",
+        permanent: true,
+      },
+      {
+        source: "/hire_for_tasks",
+        destination: "/hire-for-tasks",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
